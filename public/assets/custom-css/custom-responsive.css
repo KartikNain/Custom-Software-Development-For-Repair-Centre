@@ -1,0 +1,75 @@
+/* =========================================
+   GLOBAL MOBILE RESPONSIVE SETTINGS
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* ---------------------------------
+       GLOBAL TABLE SETTINGS
+    --------------------------------- */
+    .table th,
+    .table td,
+    .listDataTable th,
+    .listDataTable td,
+    .scrapTable th,
+    .scrapTable td,
+    #UserListTable th,
+    #UserListTable td,
+    #depotListTable th,
+    #depotListTable td {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    /* ---------------------------------
+       HEADINGS
+    --------------------------------- */
+    .card-header h5 {
+        font-size: 16px;
+    }
+
+    .customerRecord h6 {
+        font-size: 14px;
+    }
+
+    /* ---------------------------------
+       BUTTONS
+    --------------------------------- */
+    .btn {
+        font-size: 13px;
+    }
+
+    /* ---------------------------------
+       BADGES
+    --------------------------------- */
+    .badge {
+        font-size: 11px;
+    }
+
+    /* ---------------------------------
+       TEXTAREAS
+    --------------------------------- */
+    textarea {
+        font-size: 13px;
+    }
+
+    /* ---------------------------------
+       SPECIAL SECTIONS
+    --------------------------------- */
+    #uploadSection {
+        padding: 15px;
+    }
+
+    .scrapNote {
+        font-size: 12px;
+    }
+
+    .abcNote {
+        font-size: 11px;
+    }
+
+    .dileveryNote {
+        padding: 15px !important;
+    }
+}
+
